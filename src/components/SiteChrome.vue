@@ -43,7 +43,7 @@ onBeforeUnmount(() => clearInterval(timer))
 
     <p class="inquiries">
       <span class="label">For inquiries</span>
-      <a class="ul" href="https://github.com/Fqasimov" target="_blank" rel="noopener">github.com/Fqasimov</a>
+      <a class="ul" href="mailto:faiq.farid0604@gmail.com">faiq.farid0604@gmail.com</a>
     </p>
   </header>
 </template>
