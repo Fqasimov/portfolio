@@ -92,6 +92,7 @@ export function createSphere(canvas, projects, { onHover, onSelect }) {
     m.rotation.set(i * 0.5, i * 0.9, 0)
     rings.add(m)
   })
+  rings.position.y = 0.25
   ringScene.add(rings)
 
   // ---- motion state ---------------------------------------------------------
@@ -192,10 +193,14 @@ export function createSphere(canvas, projects, { onHover, onSelect }) {
       m.material.opacity = clamp((t - 0.4 - u.delay) * 1.6, 0, 1) * (hovered && m !== hovered ? 0.55 : 1)
     }
 
-    rings.rotation.y = t * 0.35
-    rings.rotation.x = Math.sin(t * 0.4) * 0.35
-    rings.children.forEach((m, i) => { m.rotation.z = t * (0.3 + i * 0.12); m.rotation.x = i * 0.5 + t * 0.2 })
-    rings.scale.setScalar(Math.min(1.12, innerWidth / 980) * Math.max(0.0001, ringScale.step(dt)))
+    // The trio sways as one so its shape stays readable; each ring turns on its own axis.
+    rings.rotation.y = Math.sin(t * 0.32) * 0.75
+    rings.rotation.x = Math.sin(t * 0.23) * 0.28
+    rings.children.forEach((m, i) => {
+      m.rotation.y = t * (0.45 + i * 0.12) + i * 2.1
+      m.rotation.x = Math.sin(t * 0.5 + i * 1.7) * 0.35
+    })
+    rings.scale.setScalar(Math.min(1.05, innerWidth / 1000) * Math.max(0.0001, ringScale.step(dt)))
 
     renderer.autoClear = true
     renderer.render(scene, camera)

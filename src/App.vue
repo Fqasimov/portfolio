@@ -2,7 +2,6 @@
 import { onMounted } from 'vue'
 import IntroLoader from './components/IntroLoader.vue'
 import SphereStage from './components/SphereStage.vue'
-import FeatureCard from './components/FeatureCard.vue'
 import SiteChrome from './components/SiteChrome.vue'
 import HeroTitle from './components/HeroTitle.vue'
 import ExploreBadge from './components/ExploreBadge.vue'
@@ -34,7 +33,6 @@ onMounted(async () => {
 <template>
   <IntroLoader />
   <SphereStage />
-  <FeatureCard />
   <SiteChrome />
   <HeroTitle />
   <ExploreBadge />

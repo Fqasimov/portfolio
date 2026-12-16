@@ -1,4 +1,4 @@
-// Every project shown on the sphere, in the work index and in the centre card.
+// Every project shown on the sphere and in the work index.
 // `shots` are screenshots of each site's homepage (first) and a section further down.
 // `url: null` marks a project that is not live yet: it links to its repository instead.
 

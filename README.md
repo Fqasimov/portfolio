@@ -1,6 +1,6 @@
 # Portfolio
 
-A one-page portfolio in Vue 3 + Vite. You stand inside a sphere lined with screenshots of every project: it drifts on its own, and scroll, drag or the arrow keys spin it. A centre card cycles through the projects in front of chrome rings, and Work, About and Contact open behind a black curtain.
+A one-page portfolio in Vue 3 + Vite. You stand inside a sphere lined with screenshots of every project: it drifts on its own, and scroll, drag or the arrow keys spin it. Chrome rings turn at the centre, and Work, About and Contact open behind a black curtain.
 
 Live: https://fqasimov.github.io/portfolio/
 
